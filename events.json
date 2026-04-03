@@ -1,0 +1,44 @@
+[
+  {
+    "title": "Enriching scholarships",
+    "date": "April 1, 2026",
+    "dateISO": "2026-04-01",
+    "summary": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "link": "https://www.anu.edu.au/"
+  },
+  {
+    "title": "Space to learn and grow",
+    "date": "April 2, 2026",
+    "dateISO": "2026-04-02",
+    "summary": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "link": "https://study.anu.edu.au/"
+  },
+  {
+    "title": "This is a test event with very long title to check how the layout handles it",
+    "date": "April 18, 2026",
+    "dateISO": "2026-04-18",
+    "summary": "Lorem ipsum dolor sit amet, consectetur adipiscing elit.",
+    "link": "https://study.anu.edu.au/node/1060"
+  },
+  {
+    "title": "An inspiring community",
+    "date": "April 22, 2026",
+    "dateISO": "2026-04-22",
+    "summary": "Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed do eiusmod tempor incididunt ut labore et dolore magna aliqua.",
+    "link": "https://study.anu.edu.au/node/601"
+  },
+  {
+    "title": "Picture yourself at ANU",
+    "date": "April 25, 2026",
+    "dateISO": "2026-04-25",
+    "summary": "Collaborate with other passionate people and make a difference.",
+    "link": "https://study.anu.edu.au/stories/"
+  },
+  {
+    "title": "Contact us",
+    "date": "April 28, 2026",
+    "dateISO": "2026-04-28",
+    "summary": "Ask a question. Do you have a question about studying at ANU? Complete our enquiry form. Current ANU student? Contact Student@anu.edu.au",
+    "link": "https://study.anu.edu.au/contact-us"
+  }
+]

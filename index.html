@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Accessible Equal-Height Event Cards</title>
+  <link rel="stylesheet" media="all" href="https://d1blp3aor2iuhp.cloudfront.net/styles/css/export.css" />
+</head>
+<body>
+
+<div class="container py-5" aria-labelledby="events-heading">
+  <header class="mb-4">
+    <h1>Events</h1>
+  </header>
+  
+  <!-- Empty container for JS to inject cards into -->
+  <div id="event-grid" class="row g-4" role="list">
+    <div class="col-12" id="loading-state">Loading events...</div>
+  </div>
+</div>
+
+  <script src="script.js"></script>
+</body>
+</html>
